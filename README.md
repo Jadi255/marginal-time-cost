@@ -105,7 +105,11 @@ closed forms. The author takes full responsibility for the content.
 
 ## Citation
 
-Please cite the article once published. Until then, cite this repository and note that the work is not yet peer reviewed.
+Please cite the preprint. 
+A preprint of this article is available
+Nasereddin, Jehad, Marginal Time-Cost Transform: A Model-Free Framework for Characterising Drug Release (July 15, 2026). Available at SSRN: https://ssrn.com/abstract=7131479 or http://dx.doi.org/10.2139/ssrn.7131479
+
+Please note that this work is not yet peer reviewed.
 
 ## Contact
 
