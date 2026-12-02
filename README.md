@@ -109,8 +109,5 @@ Nasereddin, J. Marginal Time-Cost Transform: A Model-Free Framework for Characte
 
 Available at: https://www.mdpi.com/1999-4923/18/12/1569
 
-Please note that this work is not yet peer reviewed.
-
 ## Contact
-
 Jehad Nasereddin — `j.nasereddin@meu.edu.jo`
