@@ -105,11 +105,9 @@ closed forms. The author takes full responsibility for the content.
 
 ## Citation
 
-Please cite the preprint. 
-A preprint of this article is available:
+Nasereddin, J. Marginal Time-Cost Transform: A Model-Free Framework for Characterising Drug Release. Pharmaceutics 2026, 18, 1569. https://doi.org/10.3390/pharmaceutics18121569
 
-
-Nasereddin, Jehad, Marginal Time-Cost Transform: A Model-Free Framework for Characterising Drug Release (July 15, 2026). Available at SSRN: https://ssrn.com/abstract=7131479 or http://dx.doi.org/10.2139/ssrn.7131479
+Available at: https://www.mdpi.com/1999-4923/18/12/1569
 
 Please note that this work is not yet peer reviewed.
 
