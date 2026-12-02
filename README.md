@@ -1,10 +1,9 @@
 # Marginal time-cost analysis of drug release
 
-Supporting code for the manuscript *Marginal time-cost analysis of drug release* (Jehad Nasereddin,
+Supporting code for the manuscript *Marginal Time-Cost Transform: A Model-Free Framework for Characterising Drug Release* (Jehad Nasereddin,
 Department of Pharmaceutical Technology and Cosmetics, Faculty of Pharmacy, Middle East University,
 Amman, Jordan).
 
-**Status: manuscript under consideration. Not yet peer reviewed.**
 
 ---
 
